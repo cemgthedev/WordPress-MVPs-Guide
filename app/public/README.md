@@ -2,7 +2,7 @@
 
 Guia técnico de arquitetura, temas, plugins, blocos, dados, APIs e operação para desenvolver soluções profissionais com WordPress. O objetivo é ajudar a escolher a tecnologia certa, entender onde cada parte deve viver e evoluir de um site gerenciável até uma aplicação integrada.
 
-> **Escopo observado neste workspace:** o arquivo `wp-includes/version.php` informa WordPress **7.1.5**. O PHP CLI disponível no ambiente Local é **8.2.29**. Em `wp-content/themes/` estão `twentytwentythree`, `twentytwentyfour`, `twentytwentyfive`, `hello-elementor` e o tema clássico `dashboards-theme`. O diretório `wp-content/plugins/` contém apenas o arquivo de proteção `index.php` na estrutura inspecionada. Não foi possível confirmar qual tema está ativo nem quais extensões estão ativas; isso depende do banco de dados e do runtime. A raiz não continha README antes desta documentação.
+> **Escopo observado neste workspace:** o arquivo `wp-includes/version.php` informa WordPress **7.1.5** e o PHP CLI do ambiente Local é **8.2.29**. Em `wp-content/themes/` estão `guide` (block theme ativo), `twentytwentythree`, `twentytwentyfour` e `twentytwentyfive`. A página publicada `Dashboard` é a página inicial; os nove capítulos de `docs/` também estão publicados como páginas WordPress. O diretório `wp-content/plugins/` contém apenas o arquivo de proteção `index.php`, e a opção do banco `active_plugins` está vazia. As páginas foram importadas dos arquivos Markdown: o banco guarda o conteúdo publicado, mas editar um `.md` não atualiza automaticamente sua página.
 >
 > Os detalhes da instalação são uma fotografia local, não uma afirmação sobre todas as instalações WordPress. Os exemplos dos capítulos são didáticos e não foram executados como funcionalidades do site. O manual descreve o ecossistema WordPress atual e chama atenção a diferenças quando relevantes.
 
@@ -55,7 +55,7 @@ flowchart LR
 3. Use a API oficial antes de SQL manual ou abstrações próprias.
 4. Valide e sanitize entradas, verifique permissões em toda operação e escape dados na saída.
 5. Escolha block theme, tema clássico, plugin ou frontend externo pelo requisito real; nenhum é automaticamente melhor para todos os casos.
-6. Trate dados de demonstração como demonstração. Os indicadores e projetos atualmente codificados em `dashboards-theme` não são dados reais nem um sistema administrativo conectado.
+6. Trate dados de demonstração como demonstração. O Dashboard deste workspace é a página inicial editorial do manual, não um painel operacional conectado a dados de negócio.
 
 ## Referências oficiais prioritárias
 

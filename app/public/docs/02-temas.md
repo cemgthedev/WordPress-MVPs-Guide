@@ -199,7 +199,7 @@ Um pacote comercial deve ter instalação e ativação claras, changelog semânt
 
 ## Exemplo deste workspace
 
-`wp-content/themes/dashboards-theme/` tem `style.css`, `functions.php`, `header.php`, `index.php` e `footer.php`: é um tema clássico, não um block theme. Usa layouts CSS e markup em PHP. Os cards/gráfico/tabela atuais são conteúdos demonstrativos no template; não consultam vendas, projetos, WooCommerce nem banco de dados. Para transformar esse layout em painel operacional, modele os dados e permissões em plugin e ligue o tema ou uma página externa às APIs correspondentes. A presença do tema no disco não prova que esteja ativo.
+`wp-content/themes/guide/` é o block theme ativo deste workspace. `theme.json` define tokens visuais, incluindo uma paleta ciano; `templates/` e `parts/` compõem o Dashboard, as páginas de capítulo e as áreas compartilhadas de header, sidebar e footer. O header centraliza o título acima de uma navbar compacta, com dropdowns categorizados e ícones. A navegação usa a lista dinâmica de páginas publicadas; o conteúdo editorial continua armazenado no WordPress e seus capítulos-fonte permanecem em `docs/`. O Dashboard é uma página inicial de navegação do manual, não um painel operacional ligado a dados de negócio.
 
 ## Referências oficiais
 

@@ -1,0 +1,238 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"layout": {
+			"contentSize": "760px",
+			"wideSize": "1440px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{
+					"slug": "canvas",
+					"name": "Canvas",
+					"color": "#f4f8fa"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "ink",
+					"name": "Ink",
+					"color": "#17273d"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#526878"
+				},
+				{
+					"slug": "navy",
+					"name": "Navy",
+					"color": "#142b4d"
+				},
+				{
+					"slug": "blue",
+					"name": "Blue",
+					"color": "#254c83"
+				},
+				{
+					"slug": "cyan-900",
+					"name": "Ciano Escuro",
+					"color": "#164e63"
+				},
+				{
+					"slug": "cyan-700",
+					"name": "Ciano Profundo",
+					"color": "#0f7184"
+				},
+				{
+					"slug": "cyan-500",
+					"name": "Ciano",
+					"color": "#06b6d4"
+				},
+				{
+					"slug": "cyan-300",
+					"name": "Ciano Claro",
+					"color": "#67e8f9"
+				},
+				{
+					"slug": "cyan-100",
+					"name": "Ciano Suave",
+					"color": "#cffafe"
+				},
+				{
+					"slug": "cyan-50",
+					"name": "Ciano Névoa",
+					"color": "#ecfeff"
+				},
+				{
+					"slug": "line",
+					"name": "Line",
+					"color": "#d8eaed"
+				},
+				{
+					"slug": "code",
+					"name": "Code",
+					"color": "#f0f8fa"
+				}
+			]
+		},
+		"typography": {
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+					"name": "Guide Sans",
+					"slug": "sans"
+				},
+				{
+					"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+					"name": "Guide Mono",
+					"slug": "mono"
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "small",
+					"name": "Small",
+					"size": "0.875rem"
+				},
+				{
+					"slug": "medium",
+					"name": "Medium",
+					"size": "1rem"
+				},
+				{
+					"slug": "large",
+					"name": "Large",
+					"size": "1.25rem"
+				},
+				{
+					"slug": "x-large",
+					"name": "Extra Large",
+					"size": "clamp(1.75rem, 3vw, 2.5rem)"
+				}
+			]
+		},
+		"spacing": {
+			"units": [
+				"%",
+				"px",
+				"rem",
+				"vw"
+			],
+			"spacingSizes": [
+				{
+					"slug": "20",
+					"name": "Small",
+					"size": "0.5rem"
+				},
+				{
+					"slug": "30",
+					"name": "Medium",
+					"size": "1rem"
+				},
+				{
+					"slug": "40",
+					"name": "Large",
+					"size": "1.5rem"
+				},
+				{
+					"slug": "50",
+					"name": "Extra Large",
+					"size": "2.5rem"
+				}
+			]
+		},
+		"useRootPaddingAwareAlignments": true
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|canvas",
+			"text": "var:preset|color|ink"
+		},
+		"spacing": {
+			"blockGap": "1rem",
+			"padding": {
+				"left": "0",
+				"right": "0"
+			}
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|sans",
+			"fontSize": "1rem",
+			"lineHeight": "1.7"
+		},
+		"elements": {
+			"heading": {
+				"color": {
+					"text": "var:preset|color|ink"
+				},
+				"typography": {
+					"fontWeight": "700",
+					"lineHeight": "1.2"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var:preset|color|cyan-700"
+				}
+			},
+			"button": {
+				"border": {
+					"radius": "0.5rem"
+				},
+				"color": {
+					"background": "var:preset|color|cyan-700",
+					"text": "var:preset|color|surface"
+				},
+				"spacing": {
+					"padding": {
+						"bottom": "0.75rem",
+						"left": "1rem",
+						"right": "1rem",
+						"top": "0.75rem"
+					}
+				},
+				"typography": {
+					"fontWeight": "700"
+				}
+			}
+		},
+		"blocks": {
+			"core/post-title": {
+				"typography": {
+					"fontWeight": "750"
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontSize": "0.9rem"
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Header",
+			"area": "header"
+		},
+		{
+			"name": "sidebar",
+			"title": "Sidebar",
+			"area": "uncategorized"
+		},
+		{
+			"name": "footer",
+			"title": "Footer",
+			"area": "footer"
+		}
+	]
+}

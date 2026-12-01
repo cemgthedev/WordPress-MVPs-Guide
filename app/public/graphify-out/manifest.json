@@ -1,0 +1,74 @@
+{
+  "functions.php": {
+    "mtime": 1796081979.57391,
+    "seen": 1796083767.378767,
+    "ast_hash": "fcb0c482162e6c8d2a9054b3189d998e",
+    "semantic_hash": "fcb0c482162e6c8d2a9054b3189d998e"
+  },
+  "theme.json": {
+    "mtime": 1796082654.5694745,
+    "seen": 1796083767.378772,
+    "ast_hash": "4c945b4005f44f5f2571114d6f5d6745",
+    "semantic_hash": "4c945b4005f44f5f2571114d6f5d6745"
+  },
+  "parts/footer.html": {
+    "mtime": 1796081896.1586123,
+    "seen": 1796083767.378774,
+    "ast_hash": "ae98e73f1f7c2fbefcec83cd21788702",
+    "semantic_hash": "ae98e73f1f7c2fbefcec83cd21788702"
+  },
+  "parts/header.html": {
+    "mtime": 1796082654.5305252,
+    "seen": 1796083767.3787751,
+    "ast_hash": "0867da4c9565ed5e5284a05080131269",
+    "semantic_hash": "0867da4c9565ed5e5284a05080131269"
+  },
+  "parts/sidebar.html": {
+    "mtime": 1796081626.377805,
+    "seen": 1796083767.378776,
+    "ast_hash": "9f1e3ead93e82bb5d08ab905e02c4762",
+    "semantic_hash": "9f1e3ead93e82bb5d08ab905e02c4762"
+  },
+  "templates/404.html": {
+    "mtime": 1796081896.3516102,
+    "seen": 1796083767.378777,
+    "ast_hash": "31d1a4c6a8c3713096adc28475c0d545",
+    "semantic_hash": "31d1a4c6a8c3713096adc28475c0d545"
+  },
+  "templates/archive.html": {
+    "mtime": 1796081896.2906291,
+    "seen": 1796083767.3787782,
+    "ast_hash": "48f531cd58c40231222c29d0a8ebf049",
+    "semantic_hash": "48f531cd58c40231222c29d0a8ebf049"
+  },
+  "templates/front-page.html": {
+    "mtime": 1796081896.1846116,
+    "seen": 1796083767.378779,
+    "ast_hash": "a9b30ae27f06615c5e07cffe8794f957",
+    "semantic_hash": "a9b30ae27f06615c5e07cffe8794f957"
+  },
+  "templates/index.html": {
+    "mtime": 1796081896.3796113,
+    "seen": 1796083767.3787796,
+    "ast_hash": "3f28d97c105c4d329f9d9ad31f7f0639",
+    "semantic_hash": "3f28d97c105c4d329f9d9ad31f7f0639"
+  },
+  "templates/page.html": {
+    "mtime": 1796081896.217615,
+    "seen": 1796083767.3787806,
+    "ast_hash": "d716a3a49fb5b669968a91a0e94a7c06",
+    "semantic_hash": "d716a3a49fb5b669968a91a0e94a7c06"
+  },
+  "templates/search.html": {
+    "mtime": 1796081896.3196163,
+    "seen": 1796083767.3787818,
+    "ast_hash": "2120797269ac51d4ac7948830a55dc00",
+    "semantic_hash": "2120797269ac51d4ac7948830a55dc00"
+  },
+  "templates/single.html": {
+    "mtime": 1796081896.254612,
+    "seen": 1796083767.3787827,
+    "ast_hash": "06eb7a4264d3bc175c93e113b64eb01c",
+    "semantic_hash": "06eb7a4264d3bc175c93e113b64eb01c"
+  }
+}
